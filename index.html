@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Inventory System</title>
+</head>
+<body>
+
+<h1>Inventory Management</h1>
+
+<h2>Add Product</h2>
+<form action="/add" method="post">
+    Name: <input type="text" name="name"><br><br>
+    Category: <input type="text" name="category"><br><br>
+    Price: <input type="number" name="price"><br><br>
+    Quantity: <input type="number" name="quantity"><br><br>
+    <button type="submit">Add</button>
+</form>
+
+<h2>Product List</h2>
+<table border="1">
+<tr>
+<th>ID</th>
+<th>Name</th>
+<th>Category</th>
+<th>Price</th>
+<th>Stock</th>
+</tr>
+
+{% for p in products %}
+<tr>
+<td>{{ p[0] }}</td>
+<td>{{ p[1] }}</td>
+<td>{{ p[2] }}</td>
+<td>{{ p[3] }}</td>
+<td>{{ p[4] }}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+</body>
+</html>

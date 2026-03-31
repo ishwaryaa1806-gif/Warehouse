@@ -1,0 +1,15 @@
+CREATE DATABASE inventory_db;
+USE inventory_db;
+
+CREATE TABLE products (
+    product_id INT PRIMARY KEY AUTO_INCREMENT,
+    name VARCHAR(100),
+    category VARCHAR(50),
+    price DECIMAL(10,2),
+    stock_quantity INT
+);
+
+INSERT INTO products (name, category, price, stock_quantity)
+VALUES 
+('Laptop', 'Electronics', 50000, 10),
+('Phone', 'Electronics', 20000, 20);
